@@ -1,18 +1,17 @@
-# PlayGround
+# World Eleven
 
-<!-- omgithub:readme:start -->
-## 🚀 Build, play, and remix with OMGithub
+Jogo web de futebol para desktop, tablet e celular, combinando partidas jogáveis com gestão de clube.
 
-**Created using [OMGithub.com](https://go.ondev.store/).**
+## Executar
 
-[![OMGithub](https://img.shields.io/badge/OMGithub-Open%20project-orange?style=for-the-badge)](https://go.ondev.store/Migueltavares020/PlayGround)
-[![GitHub](https://img.shields.io/badge/GitHub-Source-181717?logo=github&style=for-the-badge)](https://github.com/Migueltavares020/PlayGround)
+```bash
+./start.sh
+```
 
-- 🎮 [Open the project](https://go.ondev.store/Migueltavares020/PlayGround).
-- ✨ [Remix this project](https://go.ondev.store/Migueltavares020/PlayGround?remix=1).
-- 💻 [Explore the source](https://github.com/Migueltavares020/PlayGround).
-- 🛠️ [Check build runs](https://github.com/Migueltavares020/PlayGround/actions).
-- 🐛 [Report an issue](https://github.com/Migueltavares020/PlayGround/issues).
-- 👤 [Explore the creator's projects](https://go.ondev.store/Migueltavares020).
-- 🌍 [Create with OMGithub](https://go.ondev.store/).
-<!-- omgithub:readme:end -->
+Acesse `http://localhost:3000`.
+
+## Controles
+
+- Teclado: WASD ou setas
+- Chute: barra de espaço
+- Tablet/celular: controles virtuais na partida
